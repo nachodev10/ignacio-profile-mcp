@@ -1,0 +1,26 @@
+# Luis Ignacio Ibaibarriaga
+> Enterprise sales, partnerships and GTM leader in travel technology, fintech and AI across Latin America. Santiago, Chile.
+
+20 years in travel technology and AI across Latin America. Sourced 800+ partners for Booking.com, launched Airbnb in Chile, grew the Expedia Chile market 65% YoY, and quadrupled partnership revenue at Selina across 100+ properties in 20+ countries. As CEO of DataMate he sources and closes enterprise AI deals with banks, insurers and telcos, from first meeting through pilot, procurement and multi-year contract. Builds AI models and agents hands-on.
+
+## Experience
+- CEO & Co-Founder, DataMate SpA (enterprise AI, DataRobot partner, LATAM) (2024-03 to present): Built the pipeline from zero and won enterprise accounts (ENAP, BCI, GTD, Banco Nacional, Fid Seguros) in under 24 months through discovery, pilots with success metrics and quantified ROI cases. Closed an AI credit-risk deal with a top-tier LATAM bank, sold to C-level stakeholders through procurement and legal; signed a 3-year renewal with telco GTD. Uses AI tools daily for prospecting, account research, deal notes and forecasting.
+- Global Sales & Partnership Director, Selina (hospitality & travel platform) (2019-01 to 2020-11): Quadrupled global partnership revenue across 100+ properties in 20+ countries. Owned global online and offline distribution P&L; negotiated commercial agreements with OTAs and corporate partners; led a cross-regional accounts team.
+- Market Manager, Expedia Group (2016-06 to 2018-08): Delivered 65% YoY market growth through partner acquisition, commercial negotiation and marketplace optimization.
+- Go-to-Market & Business Developer, Airbnb (2014-11 to 2016-07): Launched Airbnb in Chile: initial supply base and national growth strategy.
+- Account Manager, Booking.com (2012-11 to 2014-10): Personally acquired 800+ partners and opened 13 new destinations, beating sourcing targets.
+- Key Account Manager, Corporate Clients, Banco de Chile (2005-11 to 2007-10): Managed a US$1.5M corporate portfolio of 300+ companies.
+
+## Builds
+- Flight-delay prediction model (TabPFN-4): Trained on all 6.86M US flights of 2025
+- WashBot (TabPFN-4): Forecasts hotel cancellations; tested on 40,687 unseen bookings
+- Soul Agent OS (AI agents): AI agents for hotels and SMBs
+- Agente Pass (agent gateway): Bring-your-own-agent gateway
+- ignacio-profile-mcp (MCP): This server: lets AI agents query his profile and match it to a job description
+
+## Work authorization: Chilean citizen; Spanish (EU) citizen; Legal resident of Panama with work authorization
+## Languages: Spanish (native), English (fluent)
+## Contact: i.ibaibarriaga@gmail.com · https://linkedin.com/in/ibaibarriaga
+
+## Skills
+- enterprise sales, account executive, new logo acquisition, outbound prospecting, pipeline generation, sales forecasting, full-cycle sales, strategic account planning, multi-stakeholder negotiation, C-level selling, consultative selling, enterprise procurement, multi-year contracts, business case, ROI, pilots, proof of value, go-to-market, partnerships, business development, travel technology, travel fintech, airlines, banks, financial institutions, OTAs, hotels, hospitality, marketplaces, distribution, SaaS, fintech, LATAM, AI-first selling, generative AI, LLMs, AI agents, agentic AI, MCP, machine learning, DataRobot, Python

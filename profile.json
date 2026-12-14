@@ -1,0 +1,31 @@
+{
+  "name": "Luis Ignacio Ibaibarriaga",
+  "headline": "Enterprise sales, partnerships and GTM leader in travel technology, fintech and AI across Latin America",
+  "location": "Santiago, Chile",
+  "work_authorization": ["Chilean citizen", "Spanish (EU) citizen", "Legal resident of Panama with work authorization"],
+  "languages": {"Spanish": "native", "English": "fluent"},
+  "open_to": ["Enterprise sales / Account Executive", "Head of Sales or Sales Director LATAM", "Partnerships / Business Development", "Country or Regional Manager", "Remote LATAM or LATAM-based roles", "Travel 40-50% within LATAM"],
+  "contact": {"email": "i.ibaibarriaga@gmail.com", "phone": "+56 9 6503 7296", "linkedin": "https://linkedin.com/in/ibaibarriaga", "github": "https://github.com/nachodev10"},
+  "summary": "20 years in travel technology and AI across Latin America. Sourced 800+ partners for Booking.com, launched Airbnb in Chile, grew the Expedia Chile market 65% YoY, and quadrupled partnership revenue at Selina across 100+ properties in 20+ countries. As CEO of DataMate he sources and closes enterprise AI deals with banks, insurers and telcos, from first meeting through pilot, procurement and multi-year contract. Builds AI models and agents hands-on.",
+  "experience": [
+    {"title": "CEO & Co-Founder", "company": "DataMate SpA (enterprise AI, DataRobot partner, LATAM)", "start": "2024-03", "end": "present", "location": "Santiago, Chile",
+     "highlights": ["Built the pipeline from zero and won enterprise accounts (ENAP, BCI, GTD, Banco Nacional, Fid Seguros) in under 24 months through discovery, pilots with success metrics and quantified ROI cases.", "Closed an AI credit-risk deal with a top-tier LATAM bank, sold to C-level stakeholders through procurement and legal; signed a 3-year renewal with telco GTD.", "Uses AI tools daily for prospecting, account research, deal notes and forecasting."]},
+    {"title": "Global Sales & Partnership Director", "company": "Selina (hospitality & travel platform)", "start": "2019-01", "end": "2020-11", "location": "Panama City, Panama",
+     "highlights": ["Quadrupled global partnership revenue across 100+ properties in 20+ countries.", "Owned global online and offline distribution P&L; negotiated commercial agreements with OTAs and corporate partners; led a cross-regional accounts team."]},
+    {"title": "Market Manager", "company": "Expedia Group", "start": "2016-06", "end": "2018-08", "location": "Chile", "highlights": ["Delivered 65% YoY market growth through partner acquisition, commercial negotiation and marketplace optimization."]},
+    {"title": "Go-to-Market & Business Developer", "company": "Airbnb", "start": "2014-11", "end": "2016-07", "location": "Chile", "highlights": ["Launched Airbnb in Chile: initial supply base and national growth strategy."]},
+    {"title": "Account Manager", "company": "Booking.com", "start": "2012-11", "end": "2014-10", "highlights": ["Personally acquired 800+ partners and opened 13 new destinations, beating sourcing targets."]},
+    {"title": "Key Account Manager, Corporate Clients", "company": "Banco de Chile", "start": "2005-11", "end": "2007-10", "highlights": ["Managed a US$1.5M corporate portfolio of 300+ companies."]}
+  ],
+  "other_roles": ["Co-Founder and former Director, Chilean Chamber of AI"],
+  "builds": [
+    {"name": "Flight-delay prediction model", "tech": "TabPFN-4", "note": "Trained on all 6.86M US flights of 2025"},
+    {"name": "WashBot", "tech": "TabPFN-4", "note": "Forecasts hotel cancellations; tested on 40,687 unseen bookings"},
+    {"name": "Soul Agent OS", "tech": "AI agents", "note": "AI agents for hotels and SMBs"},
+    {"name": "Agente Pass", "tech": "agent gateway", "note": "Bring-your-own-agent gateway"},
+    {"name": "ignacio-profile-mcp", "tech": "MCP", "note": "This server: lets AI agents query his profile and match it to a job description"}
+  ],
+  "education": "Ingenieria Comercial (Commercial Engineering, B.Sc.), Universidad Finis Terrae, Santiago, 2000-2005",
+  "skills": ["enterprise sales", "account executive", "new logo acquisition", "outbound prospecting", "pipeline generation", "sales forecasting", "full-cycle sales", "strategic account planning", "multi-stakeholder negotiation", "C-level selling", "consultative selling", "enterprise procurement", "multi-year contracts", "business case", "ROI", "pilots", "proof of value", "go-to-market", "partnerships", "business development", "travel technology", "travel fintech", "airlines", "banks", "financial institutions", "OTAs", "hotels", "hospitality", "marketplaces", "distribution", "SaaS", "fintech", "LATAM", "AI-first selling", "generative AI", "LLMs", "AI agents", "agentic AI", "MCP", "machine learning", "DataRobot", "Python"],
+  "not_claimed": ["Portuguese", "7-figure single deals (not verified)", "headless CRM experience"]
+}
